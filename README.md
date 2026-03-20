@@ -11,4 +11,4 @@ Currently, gig workers have **no income protection** against these uncontrollabl
 
 [View Full Project PPT](https://docs.google.com/presentation/d/1g-PD38XHpTd4v6cq4XeCIdQ0p_wlj4j_/edit?usp=sharing&ouid=110525973610257757902&rtpof=true&sd=true)
 
-[Watch Project Demo on YouTube](https://www.youtube.com/watch?v=YOUR_VIDEO_ID)
+[Watch Project Demo on YouTube](https://youtu.be/c1uYOJw2VIc)
